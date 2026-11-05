@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FiveArc · Support</title>
-<meta name="description" content="Support and contact for FiveArc (formerly Waqt) — offline prayer times, qibla and adhan.">
+<meta name="description" content="Support and contact for FiveArc (formerly Waqt) — prayer times, qibla and adhan that work offline.">
 <style>
   :root { color-scheme: dark light; }
   * { box-sizing: border-box; }
@@ -106,15 +106,20 @@ human is the email below — it goes straight to the developer.</p>
 
 <div class="card">
   <h3>Does FiveArc need internet or my location?</h3>
-  <p>No to both. Prayer times are computed on your device from a bundled city database,
-  and the app never requests GPS permission. It works with no connection at all.</p>
+  <p>Location: never. FiveArc does not ask for GPS permission; prayer times are computed on
+  your device from a bundled city database. Internet: prayer times, adhan alerts, the qibla,
+  dhikr and the monthly table all work with no connection. Qur'an recitation is the exception:
+  the audio streams from everyayah.com, and a sura you download then plays offline. The Qur'an
+  text itself is inside the app.</p>
 </div>
 
 <div class="card">
-  <h3>The qibla arrow doesn't rotate</h3>
-  <p>That is intentional. FiveArc shows a fixed bearing for your selected city rather than a
-  live compass, because a live compass would require sensors and permissions the app
-  deliberately avoids. Face the direction shown relative to north.</p>
+  <h3>How does the qibla compass work?</h3>
+  <p>On phones with a magnetometer the arrow turns with the phone. FiveArc reads the magnetic
+  heading, which needs no permission, and corrects it to true north with the World Magnetic
+  Model for your selected city. Phones without a magnetometer get a fixed bearing relative to
+  north instead, and the screen says so. Hold the phone flat and away from metal and magnets
+  for a steady reading.</p>
 </div>
 
 <h2>Privacy</h2>
@@ -167,15 +172,19 @@ human is the email below — it goes straight to the developer.</p>
 
 <div class="card">
   <h3>İnternet veya konum gerekiyor mu?</h3>
-  <p>İkisi de gerekmiyor. Vakitler cihazınızdaki şehir veritabanından hesaplanır ve
-  uygulama hiçbir zaman konum izni istemez. Tamamen çevrimdışı çalışır.</p>
+  <p>Konum: hiçbir zaman. FiveArc konum izni istemez; vakitler cihazınızdaki şehir
+  veritabanından hesaplanır. İnternet: vakitler, ezan bildirimleri, kıble, zikir ve aylık
+  cetvel bağlantı olmadan çalışır. Tek istisna Kur'an tilavetidir: ses everyayah.com'dan
+  akar, indirdiğiniz sure sonra çevrimdışı çalar. Kur'an metni uygulamanın içindedir.</p>
 </div>
 
 <div class="card">
-  <h3>Kıble oku dönmüyor</h3>
-  <p>Bu kasıtlı. FiveArc canlı pusula yerine seçtiğiniz şehir için sabit bir yön gösterir;
-  canlı pusula, uygulamanın bilerek kaçındığı sensör ve izinleri gerektirirdi. Gösterilen
-  yönü kuzeye göre alın.</p>
+  <h3>Kıble pusulası nasıl çalışır?</h3>
+  <p>Manyetometresi olan telefonlarda ok telefonla birlikte döner. FiveArc izin gerektirmeyen
+  manyetik yönü okur ve seçtiğiniz şehir için Dünya Manyetik Modeli ile gerçek kuzeye
+  düzeltir. Manyetometresi olmayan telefonlarda ok kuzeye göre sabit bir yön gösterir ve
+  ekran bunu söyler. Sabit bir okuma için telefonu düz tutun, metal ve mıknatıslardan uzak
+  durun.</p>
 </div>
 
 <div class="card">
