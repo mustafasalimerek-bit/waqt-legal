@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FiveArc · Privacy Policy</title>
+<meta name="description" content="What FiveArc (formerly Waqt) does with your information: prayer times on your device, ads outside the Community, the Friday khutbah and the optional Community.">
+<style>
+  :root { color-scheme: dark light; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 48px 24px 72px;
+    line-height: 1.65; color: #F4EFE6;
+    background: linear-gradient(180deg, #050914 0%, #131B34 100%);
+    background-attachment: fixed; min-height: 100vh; overflow-wrap: break-word;
+  }
+  @media (prefers-color-scheme: light) {
+    body { color: #131B34; background: linear-gradient(180deg, #FBF8F2 0%, #FFFFFF 100%); }
+    .muted { color: #6B6558; }
+    a { color: #B8801F; }
+    footer { border-top-color: #E7E0D2; }
+  }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
+  .brand-mark {
+    width: 52px; height: 52px; border-radius: 13px; flex: none;
+    background: linear-gradient(180deg, #050914, #131B34);
+    border: 1px solid rgba(255,181,77,.25);
+    display: grid; place-items: center;
+  }
+  h1 { margin: 0; font-size: 28px; letter-spacing: .2px; line-height: 1.25; }
+  .muted { color: #9A937F; }
+  .updated { margin: 6px 0 28px; font-size: 14px; }
+  h2 { font-size: 19px; margin: 38px 0 10px; }
+  p { margin: 12px 0; }
+  ul, ol { margin: 8px 0 12px; padding-inline-start: 22px; }
+  li { margin: 7px 0; }
+  .lede { font-size: 17px; }
+  a { color: #FFB54D; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid rgba(244,239,230,.14); font-size: 14px; }
+  footer nav { margin-bottom: 8px; }
+  footer nav a { white-space: nowrap; }
+  footer nav a[aria-current="page"] { color: inherit; text-decoration: none; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="brand">
+  <div class="brand-mark">
+    <svg width="34" height="20" viewBox="0 0 92 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M6 34 Q40 12 66 14" fill="none" stroke="#E8A24A" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="70" cy="13" r="9.5" fill="#FFB54D"/>
+    </svg>
+  </div>
+  <div>
+    <div class="muted" style="font-size:14px">FiveArc · formerly Waqt</div>
+    <h1>Privacy Policy</h1>
+  </div>
+</div>
+<p class="updated muted">Last updated: 2026-11-06 (version 1.3.0)</p>
+
+<p class="lede">FiveArc (formerly Waqt) is a prayer-times app by Erek Studio. This policy says plainly what it does
+with your information. The short version: <strong>prayer times, adhan alerts, the Qur’an, the qibla and dhikr work on
+your device, with no account and no location permission, and nothing you do with them is sent to us.</strong> Outside
+the Community, FiveArc shows non-personalized ads from Google AdMob, which FiveArc Pro removes. Two optional parts use
+Erek Studio’s server: the Friday khutbah, which FiveArc downloads without any sign-in, and the Community — dua
+requests, chat rooms and private messages — which needs a sign-in and keeps what you share there. Neither shows ads,
+and nothing from either reaches the ad SDK.</p>
+
+<h2 id="who">Who is responsible</h2>
+<p>FiveArc is made by Mustafa Salim Erek, an individual developer in Türkiye who publishes apps as Erek Studio. He is
+responsible (the “controller”) for the personal data this policy describes. Contact:
+<a href="mailto:mustafasalimerek@gmail.com">mustafasalimerek@gmail.com</a>.</p>
+
+<h2 id="device">Prayer times and your settings stay on your device</h2>
+<p>FiveArc computes prayer times on your device from a city database inside the app; you choose your city. It never
+asks for location permission and never reads your coordinates. Your settings — city, language, calculation method,
+adjustments, notification choices, missed-prayer (kaza) counts and tasbih counts — are stored only on your device, and
+on Android they are excluded from cloud backup. The missed-prayer backup code is created on your device and FiveArc
+never sends it anywhere: you carry it to your new phone yourself. The home-screen widget reads the next prayer time
+from data FiveArc keeps on your device (on iPhone, in a storage area shared only with the widget).</p>
+<p>FiveArc itself has no analytics and no crash reporting, and we never sell your personal information. What the
+Google ad SDK collects is described under <a href="#ads">Advertising</a>.</p>
+
+<h2 id="quran">Qur’an recitation</h2>
+<p>The Qur’an’s Arabic text is inside the app (Tanzil Project). Recitation audio comes from everyayah.com, a public
+Qur’an-audio site that Erek Studio does not run: when you play or download a sura, FiveArc fetches its audio files from
+there. As with any download, everyayah.com can see your device’s IP address and which files were requested, under its
+own terms. FiveArc sends it nothing else. Suras you download are stored on your device, excluded from device backups,
+and play offline.</p>
+
+<h2 id="khutbah">The Friday khutbah</h2>
+<p>The Friday khutbah needs no account. To show it, FiveArc downloads that Friday’s khutbah in your app language from
+Erek Studio’s server, which is hosted by Cloudflare. The request carries the date of the Friday, the language and the
+app’s name and version — and, like any request on the internet, your device’s IP address. Nothing else is sent: no
+sign-in, no identifier, nothing about your prayers or your settings. The server reads the IP address only to limit how
+many requests one network can make, as a keyed hash, and does not store it. The last few khutbahs are kept on your
+device; older ones are deleted.</p>
+<p>The khutbah is the same for everyone who reads it in your language. Each week it is prepared by AI (Claude, from
+Anthropic) from a fixed plan of themes and Qur’anic verses and checked by a separate AI review; when a check fails, a
+khutbah written and reviewed in advance is shown instead. Nothing about you goes into it, and the verses are shown from
+the Qur’an inside the app.</p>
+<p>The Friday reminder is a notification your device schedules for itself, 60 minutes before Dhuhr on Friday. You can
+turn it off in Settings. It uses no server.</p>
+
+<h2 id="ads">Advertising (outside the Community)</h2>
+<p>FiveArc shows ads from Google AdMob: an occasional full-screen ad after you finish a task that is not an act of
+worship, and an optional video you choose to play for a four-hour pass to the extra features (the Qur’an tab, qibla
+compass, tasbih counter, monthly table and missed-prayer tracker). There is no banner anywhere in the app. No ad plays
+by itself on a worship screen, none interrupts the adhan, and none appears while Qur’an recitation is playing.
+<strong>Prayer times, the countdown and adhan notifications are never behind an ad or a subscription.</strong></p>
+<p><strong>Never in the Community or the khutbah.</strong> The Community and the Friday khutbah show no ads of any
+kind, and FiveArc gives the ad SDK nothing from them — no words, content, identifiers or events. Entering the Community
+cancels any full-screen ad that was about to appear, and the next one can come only after a task you finish later.
+After FiveArc has shown you crisis help resources, no ad appears by itself for the rest of that session.</p>
+<p><strong>Non-personalized.</strong> Every ad request is non-personalized. FiveArc does not use the advertising
+identifier (IDFA or Android advertising ID) to personalize ads, never shows the App Tracking Transparency prompt, and its
+iOS privacy manifest declares no tracking. Serving even a non-personalized ad means Google receives some data. To deliver
+an ad, limit how often you see it, prevent fraud and count impressions, Google may process:</p>
+<ul>
+  <li>your device’s <strong>IP address</strong>, and a coarse location (roughly, country or region) derived from
+  it;</li>
+  <li><strong>device and app information</strong> — device model, operating-system version, language, and the fact that
+  the request came from FiveArc;</li>
+  <li><strong>ad interaction data</strong> — that an ad was requested, shown or tapped.</li>
+</ul>
+<p>Google acts as an independent controller of that data, as described in
+<a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use
+our services</a>.</p>
+<p><strong>Consent.</strong> In the EEA, the UK and Switzerland, FiveArc shows Google’s certified consent form (the
+User Messaging Platform) before requesting any ad. If you do not consent, no ad is requested at all — not even a
+non-personalized one. You can reopen the form and change your answer at any time in <strong>Settings › Ad privacy
+choices</strong>.</p>
+<p><strong>“Why am I seeing ads?” and “Report an ad”.</strong> In Settings, a page explains why FiveArc shows ads and
+what they are based on: the app and its content category, your language and your approximate region from your IP
+address — no profile of you. “Report an ad” lets you tell us about an ad that is inappropriate or not suitable for your
+age: it opens your email app with a message to us that contains the app version, your platform and app language, and
+the format, time and AdMob response ID of the last ad you saw (FiveArc keeps these only in memory while it runs).
+Nothing is sent unless you send the email.</p>
+<p><strong>FiveArc Pro and Chat+ remove ads.</strong> With FiveArc Pro, or with Chat+ while it is active, no ad is shown
+anywhere in the app and no further ad request is made. When FiveArc knows about the subscription at launch, the ad SDK
+is not started at all.</p>
+
+<h2 id="community">The Community (optional)</h2>
+<p>The Community is an optional part of FiveArc: dua requests, where members ask one another for dua and make dua for
+each other; a chat room for each of FiveArc’s ten languages; and private messages between people who have written in
+the same room. Only FiveArc users can join, and a Community account is separate from any chat account in Erek Studio’s
+other apps, with its own profile, blocks, messages, purchases and deletion. The Community is for adults (18 and over).
+Nothing in it is needed for prayer times or anything else in FiveArc, and nothing below applies unless you sign in to
+it.</p>
+<p><strong>What the Community keeps, and only if you use it:</strong></p>
+<ul>
+  <li><strong>Your sign-in:</strong> the account identifier that Sign in with Apple (on iPhone and iPad) or Sign in
+  with Google (on Android) gives us. We don’t keep the email address, name or picture a sign-in may share: the server
+  reads only the identifier. When you sign in with Apple, the server may also keep an encrypted Apple token whose only
+  use is to revoke Sign in with Apple when you delete your account.</li>
+  <li><strong>Your profile:</strong> your nickname; your birth year, to keep the Community for adults (never shown);
+  whether you are a brother or a sister — you say it yourself, it is set once, it is used only to decide who may send
+  you private messages, and it is never shown to anyone; the avatar you pick; an optional display name and “About you”
+  line; and your “Who can message me” choice. The Community has no profile photos, and it never asks for your country
+  or city.</li>
+  <li><strong>Your consent:</strong> which version of the community rules and consents you accepted, and when.</li>
+  <li><strong>What you share:</strong> dua requests, comments, room messages, private messages and your “I made dua”
+  taps.</li>
+  <li><strong>Safety records:</strong> reports you make or that are made about you, the people you block, and the
+  outcome of any moderation.</li>
+  <li><strong>A push token,</strong> if notifications are allowed for FiveArc, so the server can tell your device that
+  someone made dua for you, commented on your request or wrote to you. The Community registers your device only after
+  you sign in to it. On iPhone and iPad the token is Apple’s push token for the app. On Android, notifications come
+  through Google’s Firebase Cloud Messaging: Firebase gives this installation of FiveArc an installation ID, which
+  Google confirms with an installation token, and the server keeps the installation ID as the push token.
+  Notifications never contain the text of a dua request, comment or message, or anyone’s name.</li>
+  <li><strong>Your Chat+ status:</strong> the App Store’s or Google Play’s record of a Chat+ subscription (transaction
+  ID, product and expiry), so the server can verify it. On Google Play the record includes the purchase token, which the
+  server keeps so it can ask Google about renewals, cancellations and refunds. We never receive your payment details,
+  and FiveArc Pro purchases never reach the server.</li>
+  <li><strong>Technical records:</strong> when you last used the Community, the rooms you have written in (for the
+  private-message rule), the counters behind the daily limits, your sign-in sessions, and a note if your device region
+  or store country is South Korea, so that Korea’s age rule applies (the app tells the server both with each request,
+  and the server keeps nothing else of them).</li>
+</ul>
+<p><strong>Why, and on what legal basis.</strong> Where data-protection law such as the EU or UK GDPR or Türkiye’s
+KVKK applies, these are the bases (GDPR articles shown):</p>
+<ul>
+  <li><strong>Running the Community you joined</strong> — signing you in, keeping your profile, showing what you share
+  to the members you share it with, delivering messages and notifications, and verifying Chat+: to perform our terms with
+  you (Art. 6(1)(b)).</li>
+  <li><strong>Keeping the Community safe</strong> — the filters and the AI check, reports, blocks, the age rule,
+  suspensions and bans, crisis help, report copies and moderation records: our legitimate interest, and our members’,
+  in a community without abuse, scams and harm (Art. 6(1)(f)); and, where the law requires it, our legal obligations
+  (Art. 6(1)(c)), for example for child-safety reports and orders from authorities.</li>
+  <li><strong>Faith and health details</strong> — joining an Islamic community shows your religion, and a dua request
+  can say something about your health or someone else’s. These are special categories of personal data. We process
+  them only with your explicit consent (Art. 9(2)(a)), which the Community asks for separately when you join, and only
+  to run the Community as described here — never for advertising or profiling. What you share is your choice; please
+  don’t write full names, addresses or medical details (the composer reminds you).</li>
+  <li><strong>The AI check in the United States</strong> is part of keeping the Community safe; because it reads what
+  you write outside your country, the Community also asks for your consent to it when you join.</li>
+</ul>
+<p><strong>Your consent is recorded, and you can withdraw it.</strong> FiveArc keeps a record of the version of the
+rules and consents you accepted and when. You can withdraw your consent at any time in the Community’s settings: from
+then on you can’t post or send messages until you give it again, and you can delete your account in the same place.
+Withdrawing doesn’t make what was done before unlawful, and it doesn’t delete what you already shared — deleting your
+account does.</p>
+<p><strong>Who processes it for us:</strong></p>
+<ul>
+  <li><strong>Cloudflare</strong> hosts Erek Studio’s server and its database on its worldwide network. Like any host,
+  it processes IP addresses to deliver and protect the service. The server does not record requests; its own logs hold
+  internal IDs, error codes and counts, never what you write.</li>
+  <li><strong>Anthropic</strong> (United States) runs the automated safety check. The text of dua requests, comments,
+  room messages and private messages is checked by Anthropic’s AI, Claude, for contact details, scams, harassment, signs
+  of crisis and the other things the <a href="community.html">community rules</a> forbid; in dua requests and their
+  comments, other people’s full names and specific places are replaced with general words (“my sister”) before they
+  are shown. When something is reported, the AI also reads the reported content and, for a report that someone may be a
+  minor, that person’s nickname, display name and “About you” line. Anthropic does this as our processor, under its
+  Commercial Terms and Data Processing Addendum. Its terms don’t allow it to train its models on what we send. It
+  deletes what we send within 30 days, except content its own safety systems flag under its Usage Policy, which it can
+  keep for up to 2 years, and except where the law requires longer.</li>
+  <li><strong>Apple and Google</strong> provide sign-in, purchases and the delivery of push notifications, under their
+  own privacy policies: on iPhone and iPad, Sign in with Apple, the App Store and Apple’s push service; on Android, Sign
+  in with Google, Google Play and Firebase Cloud Messaging.</li>
+</ul>
+<p>No advertising or analytics company receives anything from the Community.</p>
+<p><strong>Where your data goes.</strong> Erek Studio is in Türkiye, the server runs on Cloudflare’s network around
+the world, and the AI check runs in the United States, so Community data is processed outside your country. For
+transfers from the EEA, the UK and Switzerland, Cloudflare’s and Anthropic’s data-processing terms include the European
+Commission’s Standard Contractual Clauses.</p>
+<p><strong>How long it is kept:</strong></p>
+<ul>
+  <li><strong>Dua requests and their comments</strong> are deleted from the server 30 days after the request was
+  posted, together with the “I made dua” taps on it. You can delete your own request or comment at any time; its text
+  is removed at once.</li>
+  <li><strong>Room messages and private messages:</strong> the server deletes a message’s text 180 days after it was
+  sent. A record without the text — who sent it, when, and in which room or conversation — stays.</li>
+  <li><strong>Reports:</strong> when a message is reported, a copy of it and of the messages around it is kept for
+  safety review for up to 365 days, then deleted; the report itself — its reason, any note and its outcome — stays. A
+  report’s copy of a dua request or comment is deleted with the request, after 30 days.</li>
+  <li><strong>Sign-in sessions</strong> expire at the latest 90 days after they are issued and are deleted 7 days after
+  they expire.</li>
+  <li><strong>Push tokens</strong> stay until you delete your account, or until Apple or Google tells the server that
+  the app is gone from the device.</li>
+  <li><strong>Your profile, consent record, blocks, the rooms you have written in, the daily counters and when you last
+  used the Community</strong> stay while your account exists.</li>
+  <li><strong>Moderation records</strong> — which rule or check acted, or which decision a moderator took, never the
+  text — stay while the Community runs, under your account’s internal number.</li>
+  <li><strong>Your account:</strong> you can delete it at any time in the Community’s settings, and the deletion is
+  immediate: your profile, sign-in, Apple token and push tokens are deleted, the text of your messages, dua requests and
+  comments is removed at once (with the comments and “I made dua” taps under your requests, and any report copies of
+  them), and your conversations close. Other report copies follow the 365-day rule above. A ban or age block stays
+  attached to a one-way hash of the Apple or Google sign-in — in the chats of all of Erek Studio’s apps — so that
+  deleting is not a way back in. The store’s record of a Chat+ subscription (on Google Play, with its purchase token)
+  stays without a link to any account, so that a subscription you still pay for can be restored to a new Community
+  account. If you no longer have the app, you can ask us by email:
+  <a href="delete.html">Deleting your Community account</a> says how, and what is deleted and what is kept.</li>
+</ul>
+<p><strong>Your choices:</strong> the Community is optional — everything else in FiveArc works without it. You can ask
+for dua without the details (“Unspoken request”), leave notifications off, choose who can message you, block or report
+anyone, withdraw your consent, and delete your account in the Community’s settings, or by email if you no longer have
+the app.</p>
+
+<h2 id="purchases">Purchases</h2>
+<p>FiveArc Pro and Chat+ are auto-renewing subscriptions, monthly or yearly, sold through the App Store and Google Play.
+Apple and Google handle the payment; we never receive or store your payment details. FiveArc reads the purchase status
+from the store on your device to unlock Pro. For Chat+, the Community server receives the store’s record of the
+subscription to verify it, as described above. Apple’s and Google’s privacy policies govern the transactions.</p>
+
+<h2 id="permissions">Permissions</h2>
+<ul>
+  <li><strong>Notifications</strong> — for adhan alerts, the Friday reminder and, if you join the Community, its
+  notifications. Optional: prayer times work without them.</li>
+  <li><strong>Exact alarms and background work</strong> (Android) — so prayer alerts fire at the precise minute.</li>
+  <li><strong>No location.</strong> FiveArc doesn’t ask for location permission. The qibla compass uses the phone’s
+  magnetic heading, which needs no permission, corrected to true north with the World Magnetic Model for your selected
+  city; your coordinates are never read or sent. The coarse, IP-derived region used for ad delivery is not GPS location
+  and is not available to the app.</li>
+</ul>
+
+<h2 id="children">Children</h2>
+<p>FiveArc’s prayer features collect no personal data from anyone, including children. Ads in FiveArc are limited to
+Google’s G (general audiences) rating and are non-personalized. The Community is for adults: it asks for your birth
+year and is closed to anyone under 18. We do not knowingly collect personal data from children.</p>
+
+<h2 id="rights">Your rights</h2>
+<p>Depending on where you live, you have the right to ask for a copy of your personal data, to have it corrected or
+deleted, to restrict or object to its processing, to receive it in a portable form, and to withdraw your consent at any
+time. Much of this you can do in the app: change your profile in the Community’s settings, delete your posts, or delete
+your account. For anything else — including correcting your birth year or the brother/sister choice, which the app
+doesn’t let you change — write to us; we answer within one month. You can also complain to the data protection
+authority where you live, or, in Türkiye, to the Personal Data Protection Authority (KVKK).</p>
+
+<h2 id="changes">Changes</h2>
+<p>If this policy changes, the new version is posted here with a new date. FiveArc 1.2.2 and earlier have no Community,
+Friday khutbah, “Why am I seeing ads?” page or “Report an ad”; everything else here applies to them as well.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Erek Studio (Mustafa Salim Erek), Türkiye ·
+<a href="mailto:mustafasalimerek@gmail.com">mustafasalimerek@gmail.com</a></p>
+
+<footer class="muted">
+  <nav aria-label="FiveArc pages"><a href="index.html">Support</a> · <a href="privacy.html" aria-current="page">Privacy Policy</a> · <a href="terms.html">Community Terms of Use</a> · <a href="community.html">Community Rules</a> · <a href="delete.html">Delete your Community account</a></nav>
+  <p>FiveArc · Erek Studio · prayer times, qibla and adhan that work offline, with an optional Community.</p>
+</footer>
+
+</body>
+</html>
