@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FiveArc · Privacy Policy</title>
-<meta name="description" content="What FiveArc (formerly Waqt) does with your information: prayer times on your device, ads outside the Community, the Friday khutbah and the optional Community.">
+<meta name="description" content="What FiveArc (formerly Waqt) does with your information: prayer times on your device, no ads, Prayer first, the Friday khutbah and the optional Community.">
 <style>
   :root { color-scheme: dark light; }
   * { box-sizing: border-box; }
@@ -58,15 +58,15 @@
     <h1>Privacy Policy</h1>
   </div>
 </div>
-<p class="updated muted">Last updated: 2026-11-06 (version 1.3.0)</p>
+<p class="updated muted">Last updated: 2026-12-16 (version 1.4.0)</p>
 
 <p class="lede">FiveArc (formerly Waqt) is a prayer-times app by Erek Studio. This policy says plainly what it does
 with your information. The short version: <strong>prayer times, adhan alerts, the Qur’an, the qibla and dhikr work on
-your device, with no account and no location permission, and nothing you do with them is sent to us.</strong> Outside
-the Community, FiveArc shows non-personalized ads from Google AdMob, which FiveArc Pro removes. Two optional parts use
-Erek Studio’s server: the Friday khutbah, which FiveArc downloads without any sign-in, and the Community — dua
-requests, chat rooms and private messages — which needs a sign-in and keeps what you share there. Neither shows ads,
-and nothing from either reaches the ad SDK.</p>
+your device, with no account and no location permission, and nothing you do with them is sent to us.</strong>
+FiveArc shows no ads and has no advertising SDK. Prayer first, part of FiveArc Pro, keeps everything it knows on your device.
+Two optional parts use Erek Studio’s server: the Friday khutbah, part of FiveArc Pro, which FiveArc downloads without
+any sign-in, and the Community — dua requests, chat rooms and private messages — which needs a sign-in and keeps what
+you share there.</p>
 
 <h2 id="who">Who is responsible</h2>
 <p>FiveArc is made by Mustafa Salim Erek, an individual developer in Türkiye who publishes apps as Erek Studio. He is
@@ -80,8 +80,33 @@ adjustments, notification choices, missed-prayer (kaza) counts and tasbih counts
 on Android they are excluded from cloud backup. The missed-prayer backup code is created on your device and FiveArc
 never sends it anywhere: you carry it to your new phone yourself. The home-screen widget reads the next prayer time
 from data FiveArc keeps on your device (on iPhone, in a storage area shared only with the widget).</p>
-<p>FiveArc itself has no analytics and no crash reporting, and we never sell your personal information. What the
-Google ad SDK collects is described under <a href="#ads">Advertising</a>.</p>
+<p>FiveArc has no analytics, no crash reporting and no ads, and we never sell your personal information. See
+<a href="#ads">No ads</a>.</p>
+
+<h2 id="prayer-first">Prayer first (FiveArc Pro)</h2>
+<p>Prayer first puts the prayer before the apps you choose, at prayer time. You choose the apps, the prayers and how
+many minutes after the adhan it starts. Each prayer’s window runs from then until that prayer’s time ends, and FiveArc
+works the windows out on your device from your prayer times. Your choices, the windows and when you last tapped “I
+prayed” stay on your device: nothing about Prayer first is sent to us or to anyone else.</p>
+<p><strong>On Android</strong>, Prayer first uses an accessibility service, which you turn on yourself after FiveArc
+explains it. It uses the service only to learn which app has come to the front: the app’s name (its package name),
+nothing else. It never reads what is on your screen or what you type, and changes nothing in other apps. When one of
+your chosen apps comes to the front during a prayer’s window, FiveArc shows the prayer page first. To list the apps
+you can choose from, FiveArc asks Android for the apps that have a launcher icon; it does not read the full list of
+installed packages. Prayer first’s settings are kept out of cloud backup and device-to-device transfer.
+<strong>To turn it off,</strong> switch Prayer first off in FiveArc (Settings › Prayer first), or turn off
+“FiveArc · Prayer first” in Android’s Settings › Accessibility. Either one stops it at once; turning the service
+off in Android’s settings also stops FiveArc from learning which app is in front.</p>
+<p><strong>On iPhone</strong> (iOS 17.2 or later), Prayer first is a reminder, not a lock. You make an automation in
+Apple’s Shortcuts app yourself — “when one of these apps is opened, run Prayer first” — and you pick the apps there.
+FiveArc never learns which apps you chose: Shortcuts runs FiveArc’s action, which only checks whether a prayer’s
+window is open, and if it is, brings FiveArc forward to the prayer page. The app you opened still opens.
+<strong>To turn it off,</strong> switch Prayer first off in FiveArc, or delete the automation in Shortcuts.</p>
+<p><strong>The Shortcuts steps.</strong> Because Apple sometimes moves Shortcuts’ buttons, FiveArc may download the
+current steps for your iOS version from this website (a small file, <a href="prayer-first-ios-guide.json">prayer-first-ios-guide.json</a>).
+It is a plain download of the same file for everyone: no sign-in, no identifier and nothing about you or your apps is
+sent. Like any request on the internet, it carries your device’s IP address to the website’s host (GitHub Pages).
+If the download fails, FiveArc shows the steps built into the app.</p>
 
 <h2 id="quran">Qur’an recitation</h2>
 <p>The Qur’an’s Arabic text is inside the app (Tanzil Project). Recitation audio comes from everyayah.com, a public
@@ -97,6 +122,8 @@ app’s name and version — and, like any request on the internet, your device�
 sign-in, no identifier, nothing about your prayers or your settings. The server reads the IP address only to limit how
 many requests one network can make, as a keyed hash, and does not store it. The last few khutbahs are kept on your
 device; older ones are deleted.</p>
+<p>The Friday khutbah is part of FiveArc Pro, because it is written with AI. Without Pro, FiveArc doesn’t download
+it, and the Friday reminder points you to Surah al-Kahf in the app’s Qur’an instead.</p>
 <p>The khutbah is the same for everyone who reads it in your language. Each week it is prepared by AI (Claude, from
 Anthropic) from a fixed plan of themes and Qur’anic verses and checked by a separate AI review; when a check fails, a
 khutbah written and reviewed in advance is shown instead. Nothing about you goes into it, and the verses are shown from
@@ -104,44 +131,13 @@ the Qur’an inside the app.</p>
 <p>The Friday reminder is a notification your device schedules for itself, 60 minutes before Dhuhr on Friday. You can
 turn it off in Settings. It uses no server.</p>
 
-<h2 id="ads">Advertising (outside the Community)</h2>
-<p>FiveArc shows ads from Google AdMob: an occasional full-screen ad after you finish a task that is not an act of
-worship, and an optional video you choose to play for a four-hour pass to the extra features (the Qur’an tab, qibla
-compass, tasbih counter, monthly table and missed-prayer tracker). There is no banner anywhere in the app. No ad plays
-by itself on a worship screen, none interrupts the adhan, and none appears while Qur’an recitation is playing.
-<strong>Prayer times, the countdown and adhan notifications are never behind an ad or a subscription.</strong></p>
-<p><strong>Never in the Community or the khutbah.</strong> The Community and the Friday khutbah show no ads of any
-kind, and FiveArc gives the ad SDK nothing from them — no words, content, identifiers or events. Entering the Community
-cancels any full-screen ad that was about to appear, and the next one can come only after a task you finish later.
-After FiveArc has shown you crisis help resources, no ad appears by itself for the rest of that session.</p>
-<p><strong>Non-personalized.</strong> Every ad request is non-personalized. FiveArc does not use the advertising
-identifier (IDFA or Android advertising ID) to personalize ads, never shows the App Tracking Transparency prompt, and its
-iOS privacy manifest declares no tracking. Serving even a non-personalized ad means Google receives some data. To deliver
-an ad, limit how often you see it, prevent fraud and count impressions, Google may process:</p>
-<ul>
-  <li>your device’s <strong>IP address</strong>, and a coarse location (roughly, country or region) derived from
-  it;</li>
-  <li><strong>device and app information</strong> — device model, operating-system version, language, and the fact that
-  the request came from FiveArc;</li>
-  <li><strong>ad interaction data</strong> — that an ad was requested, shown or tapped.</li>
-</ul>
-<p>Google acts as an independent controller of that data, as described in
-<a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and
-<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use
-our services</a>.</p>
-<p><strong>Consent.</strong> In the EEA, the UK and Switzerland, FiveArc shows Google’s certified consent form (the
-User Messaging Platform) before requesting any ad. If you do not consent, no ad is requested at all — not even a
-non-personalized one. You can reopen the form and change your answer at any time in <strong>Settings › Ad privacy
-choices</strong>.</p>
-<p><strong>“Why am I seeing ads?” and “Report an ad”.</strong> In Settings, a page explains why FiveArc shows ads and
-what they are based on: the app and its content category, your language and your approximate region from your IP
-address — no profile of you. “Report an ad” lets you tell us about an ad that is inappropriate or not suitable for your
-age: it opens your email app with a message to us that contains the app version, your platform and app language, and
-the format, time and AdMob response ID of the last ad you saw (FiveArc keeps these only in memory while it runs).
-Nothing is sent unless you send the email.</p>
-<p><strong>FiveArc Pro and Chat+ remove ads.</strong> With FiveArc Pro, or with Chat+ while it is active, no ad is shown
-anywhere in the app and no further ad request is made. When FiveArc knows about the subscription at launch, the ad SDK
-is not started at all.</p>
+<h2 id="ads">No ads</h2>
+<p>From version 1.4.0, FiveArc shows no ads anywhere and contains no advertising SDK. It does not use or read the
+advertising identifier (IDFA or Android advertising ID), never shows the App Tracking Transparency prompt, and its iOS
+privacy manifest declares no tracking. Nothing in FiveArc is sent to an advertising or analytics company.
+<strong>Prayer times, the countdown and adhan notifications are free, and never behind a subscription.</strong></p>
+<p>FiveArc 1.3.x showed non-personalized ads from Google AdMob outside the Community. If you still use 1.3.x, the
+<a href="privacy-1.3.html">earlier policy</a> describes them; updating to 1.4.0 removes them.</p>
 
 <h2 id="community">The Community (optional)</h2>
 <p>The Community is an optional part of FiveArc: dua requests, where members ask one another for dua and make dua for
@@ -262,7 +258,9 @@ anyone, withdraw your consent, and delete your account in the Community’s sett
 the app.</p>
 
 <h2 id="purchases">Purchases</h2>
-<p>FiveArc Pro and Chat+ are auto-renewing subscriptions, monthly or yearly, sold through the App Store and Google Play.
+<p>FiveArc Pro includes Prayer first and the Friday khutbah; Chat+ includes FiveArc Pro while it is active. Everything
+else in FiveArc is free. FiveArc Pro and Chat+ are auto-renewing subscriptions, monthly or yearly, sold through the App
+Store and Google Play.
 Apple and Google handle the payment; we never receive or store your payment details. FiveArc reads the purchase status
 from the store on your device to unlock Pro. For Chat+, the Community server receives the store’s record of the
 subscription to verify it, as described above. Apple’s and Google’s privacy policies govern the transactions.</p>
@@ -272,16 +270,16 @@ subscription to verify it, as described above. Apple’s and Google’s privacy 
   <li><strong>Notifications</strong> — for adhan alerts, the Friday reminder and, if you join the Community, its
   notifications. Optional: prayer times work without them.</li>
   <li><strong>Exact alarms and background work</strong> (Android) — so prayer alerts fire at the precise minute.</li>
+  <li><strong>Accessibility service</strong> (Android, only if you turn on <a href="#prayer-first">Prayer first</a>) —
+  to learn which app is in front, as described above. Off unless you turn it on.</li>
   <li><strong>No location.</strong> FiveArc doesn’t ask for location permission. The qibla compass uses the phone’s
   magnetic heading, which needs no permission, corrected to true north with the World Magnetic Model for your selected
-  city; your coordinates are never read or sent. The coarse, IP-derived region used for ad delivery is not GPS location
-  and is not available to the app.</li>
+  city; your coordinates are never read or sent.</li>
 </ul>
 
 <h2 id="children">Children</h2>
-<p>FiveArc’s prayer features collect no personal data from anyone, including children. Ads in FiveArc are limited to
-Google’s G (general audiences) rating and are non-personalized. The Community is for adults: it asks for your birth
-year and is closed to anyone under 18. We do not knowingly collect personal data from children.</p>
+<p>FiveArc’s prayer features collect no personal data from anyone, including children, and FiveArc shows no ads. The
+Community is for adults: it asks for your birth year and is closed to anyone under 18. We do not knowingly collect personal data from children.</p>
 
 <h2 id="rights">Your rights</h2>
 <p>Depending on where you live, you have the right to ask for a copy of your personal data, to have it corrected or
@@ -292,8 +290,9 @@ doesn’t let you change — write to us; we answer within one month. You can al
 authority where you live, or, in Türkiye, to the Personal Data Protection Authority (KVKK).</p>
 
 <h2 id="changes">Changes</h2>
-<p>If this policy changes, the new version is posted here with a new date. FiveArc 1.2.2 and earlier have no Community,
-Friday khutbah, “Why am I seeing ads?” page or “Report an ad”; everything else here applies to them as well.</p>
+<p>If this policy changes, the new version is posted here with a new date. FiveArc 1.3.x showed ads; the
+<a href="privacy-1.3.html">earlier policy</a> covers them. FiveArc 1.3.x has no Prayer first, and FiveArc 1.2.2 and
+earlier have no Community or Friday khutbah; everything else here applies to them as well.</p>
 
 <h2 id="contact">Contact</h2>
 <p>Erek Studio (Mustafa Salim Erek), Türkiye ·

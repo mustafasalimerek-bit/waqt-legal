@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "variants": [
+    {
+      "minIos": 17,
+      "maxIos": 26,
+      "steps": {
+        "en": [
+          "In Shortcuts, tap Automation, then +.",
+          "Choose App, select your apps (several at once is fine), choose Run Immediately, then tap Next.",
+          "Add the action “{action}” from FiveArc, then tap Done."
+        ],
+        "tr": [
+          "Kestirmeler’de Otomasyon’a, ardından +’ya dokun.",
+          "Uygulama’yı seç, uygulamalarını seç (birden fazla olabilir), Hemen Çalıştır’ı seç ve Sonraki’ye dokun.",
+          "FiveArc’tan “{action}” eylemini ekle ve Bitti’ye dokun."
+        ],
+        "ar": [
+          "في الاختصارات، اضغط «أتمتة» ثم +.",
+          "اختر «تطبيق»، وحدّد التطبيقات (يمكن عدة تطبيقات معًا)، واختر «تشغيل فورًا»، ثم اضغط «التالي».",
+          "أضف الإجراء «{action}» من FiveArc، ثم اضغط «تم»."
+        ],
+        "fa": [
+          "در Shortcuts روی Automation و سپس + بزنید.",
+          "App را انتخاب کنید، برنامه‌هایتان را برگزینید (چند برنامه با هم ممکن است)، Run Immediately را انتخاب کنید و روی Next بزنید.",
+          "کنش «{action}» از FiveArc را اضافه کنید و روی Done بزنید."
+        ],
+        "ur": [
+          "Shortcuts میں Automation پر، پھر + پر ٹیپ کریں۔",
+          "App چنیں، اپنی ایپس منتخب کریں (ایک ساتھ کئی بھی چل سکتی ہیں)، Run Immediately چنیں، پھر Next پر ٹیپ کریں۔",
+          "FiveArc کا ایکشن «{action}» شامل کریں، پھر Done پر ٹیپ کریں۔"
+        ],
+        "bn": [
+          "Shortcuts-এ Automation-এ, তারপর +-এ ট্যাপ করুন।",
+          "App বেছে নিন, আপনার অ্যাপগুলো নির্বাচন করুন (একসাথে কয়েকটিও চলে), Run Immediately বেছে নিন, তারপর Next-এ ট্যাপ করুন।",
+          "FiveArc থেকে «{action}» অ্যাকশন যোগ করুন, তারপর Done-এ ট্যাপ করুন।"
+        ],
+        "id": [
+          "Di Pintasan, ketuk Otomatisasi, lalu +.",
+          "Pilih App, pilih aplikasi Anda (beberapa sekaligus juga bisa), pilih Jalankan Segera, lalu ketuk Berikutnya.",
+          "Tambahkan tindakan “{action}” dari FiveArc, lalu ketuk Selesai."
+        ],
+        "ms": [
+          "Dalam Pintasan, ketik Automasi, kemudian +.",
+          "Pilih App, pilih aplikasi anda (beberapa sekali gus pun boleh), pilih Jalankan Serta-merta, kemudian ketik Seterusnya.",
+          "Tambah tindakan “{action}” daripada FiveArc, kemudian ketik Selesai."
+        ],
+        "de": [
+          "Tippe in Kurzbefehle auf Automation und dann auf +.",
+          "Wähle App, wähle deine Apps (mehrere auf einmal gehen), wähle Sofort ausführen und tippe auf Weiter.",
+          "Füge die Aktion „{action}“ von FiveArc hinzu und tippe auf Fertig."
+        ],
+        "fr": [
+          "Dans Raccourcis, touchez Automatisation, puis +.",
+          "Choisissez App, sélectionnez vos apps (plusieurs à la fois, c’est possible), choisissez Exécuter immédiatement, puis touchez Suivant.",
+          "Ajoutez l’action « {action} » de FiveArc, puis touchez OK."
+        ]
+      }
+    },
+    {
+      "minIos": 27,
+      "steps": {
+        "en": [
+          "In Shortcuts, go back to the first screen (tap ‹), tap Automation, then +.",
+          "Tap Automation, choose App, and pick your apps (several at once is fine). Leave Notify off.",
+          "Search for “{action}”, tap it, then tap ‹ to save."
+        ],
+        "tr": [
+          "Kestirmeler’de ilk ekrana dön (‹’ye dokun), Otomasyon’a, ardından +’ya dokun.",
+          "Otomasyon’a dokun, Uygulama’yı seç ve uygulamalarını seç (birden fazla olabilir). Bildir’i kapalı bırak.",
+          "“{action}” diye ara, ona dokun, ardından kaydetmek için ‹’ye dokun."
+        ],
+        "ar": [
+          "في الاختصارات، ارجع إلى الشاشة الأولى (اضغط ‹)، ثم اضغط «أتمتة» ثم +.",
+          "اضغط «أتمتة»، واختر «تطبيق»، وحدّد التطبيقات (يمكن عدة تطبيقات معًا). اترك «إشعار» مطفأً.",
+          "ابحث عن «{action}»، واضغط عليه، ثم اضغط ‹ للحفظ."
+        ],
+        "fa": [
+          "در Shortcuts به صفحهٔ اول برگردید (روی ‹ بزنید)، روی Automation و سپس + بزنید.",
+          "روی Automation بزنید، App را انتخاب کنید و برنامه‌هایتان را برگزینید (چند برنامه با هم ممکن است). Notify را خاموش بگذارید.",
+          "«{action}» را جست‌وجو کنید، رویش بزنید، سپس برای ذخیره روی ‹ بزنید."
+        ],
+        "ur": [
+          "Shortcuts میں پہلی اسکرین پر واپس جائیں (‹ پر ٹیپ کریں)، Automation پر، پھر + پر ٹیپ کریں۔",
+          "Automation پر ٹیپ کریں، App چنیں اور اپنی ایپس منتخب کریں (ایک ساتھ کئی بھی چل سکتی ہیں)۔ Notify بند رہنے دیں۔",
+          "«{action}» تلاش کریں، اس پر ٹیپ کریں، پھر محفوظ کرنے کے لیے ‹ پر ٹیپ کریں۔"
+        ],
+        "bn": [
+          "Shortcuts-এ প্রথম স্ক্রিনে ফিরে যান (‹ ট্যাপ করুন), Automation-এ, তারপর +-এ ট্যাপ করুন।",
+          "Automation-এ ট্যাপ করুন, App বেছে নিন এবং আপনার অ্যাপগুলো নির্বাচন করুন (একসাথে কয়েকটিও চলে)। Notify বন্ধ রাখুন।",
+          "«{action}» খুঁজুন, তাতে ট্যাপ করুন, তারপর সংরক্ষণ করতে ‹ ট্যাপ করুন।"
+        ],
+        "id": [
+          "Di Pintasan, kembali ke layar pertama (ketuk ‹), ketuk Otomatisasi, lalu +.",
+          "Ketuk Otomatisasi, pilih App, dan pilih aplikasi Anda (beberapa sekaligus juga bisa). Biarkan Beri Tahu tetap mati.",
+          "Cari “{action}”, ketuk, lalu ketuk ‹ untuk menyimpan."
+        ],
+        "ms": [
+          "Dalam Pintasan, kembali ke skrin pertama (ketik ‹), ketik Automasi, kemudian +.",
+          "Ketik Automasi, pilih App, dan pilih aplikasi anda (beberapa sekali gus pun boleh). Biarkan Beritahu dimatikan.",
+          "Cari “{action}”, ketik padanya, kemudian ketik ‹ untuk menyimpan."
+        ],
+        "de": [
+          "Geh in Kurzbefehle zurück zum ersten Bildschirm (tippe auf ‹), tippe auf Automation und dann auf +.",
+          "Tippe auf Automation, wähle App und wähle deine Apps (mehrere auf einmal gehen). Lass Mitteilen aus.",
+          "Suche nach „{action}“, tippe darauf und dann auf ‹, um zu sichern."
+        ],
+        "fr": [
+          "Dans Raccourcis, revenez au premier écran (touchez ‹), touchez Automatisation, puis +.",
+          "Touchez Automatisation, choisissez App et sélectionnez vos apps (plusieurs à la fois, c’est possible). Laissez Notifier désactivé.",
+          "Recherchez « {action} », touchez-la, puis touchez ‹ pour enregistrer."
+        ]
+      }
+    }
+  ]
+}
