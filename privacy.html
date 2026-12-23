@@ -147,18 +147,18 @@ invite code.</p>
 who owns it, never a name, because Waqt never sends one. A nickname you give another member stays on your device.
 Anyone with an invite code can open the circle’s join page, which shows the dhikr, the target and the number of
 members, and no player IDs.</p>
-<p><strong>Limits and logs.</strong> The server counts requests per hour to stop abuse. For starting a player and
-joining a circle these counters use a keyed hash of your IP address, never the address itself, and they are deleted
-after 2 hours. The server keeps no IP addresses in its logs, and its logs contain no counts, secrets or invite
-codes.</p>
+<p><strong>Limits and logs.</strong> To stop abuse, the server counts requests per hour: under your player ID, and, for
+starting a player, joining a circle and opening a join page, under a keyed hash of your IP address, never the address
+itself. These counters are deleted within three hours. The server keeps no IP addresses in its logs, and its logs
+contain no counts, secrets or invite codes.</p>
 <p><strong>How long it is kept.</strong> A player who has not used Tasbih together for 180 days is deleted with the
 circles they own and their memberships. A circle with no count and no join for 180 days is deleted with its members and
 its invite code. Starting a circle again sets every count back to zero. The owner can remove a member or delete the
 circle at any time, and any member can leave.</p>
 <p><strong>Deleting it yourself.</strong> In Waqt, open Settings and choose <em>Delete tasbih-circle data</em>. Waqt
-then asks the server to delete your player record, every circle you own with its members and invite code, and all your
-memberships, and it clears the ID stored on your device. This needs an internet connection. If you uninstall Waqt
-without deleting, everything is removed after 180 days without activity.</p>
+then asks the server to delete your player record, every circle you own with its members and invite code, all your
+memberships and the request counters under your player ID, and it clears the ID stored on your device. This needs an
+internet connection. If you uninstall Waqt without deleting, everything is removed after 180 days without activity.</p>
 
 <h2 id="ads">No ads</h2>
 <p>From version 1.4.0, Waqt shows no ads anywhere and contains no advertising SDK. It does not use or read the
